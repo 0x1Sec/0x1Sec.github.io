@@ -217,7 +217,7 @@ footer a{color:var(--accent)}
       </div>
       <div class="stat-grid">
         <div class="stat-card">
-          <div class="stat-num">9</div>
+<div class="stat-num">10</div>
           <div class="stat-label">Published Write-ups</div>
         </div>
         <div class="stat-card">
@@ -307,6 +307,25 @@ footer a{color:var(--accent)}
     <div class="post-grid">
 
       <article class="post-card">
+        <div class="post-card-stripe stripe-purple"></div>
+        <div class="post-card-body">
+          <div class="post-eyebrow post-eyebrow-purple">Reverse Engineering · Windows Internals</div>
+          <h3 class="post-title">Patched in Name Only</h3>
+          <p class="post-desc">I diffed netlogon.dll across the CVE-2026-41089 fix. The old copy routine is still there, still called from 8 places, behind a feature flag. Then I tried to crash a DC with it and couldn't.</p>
+          <div class="post-tags">
+            <span class="ptag">CVE-2026-41089</span>
+            <span class="ptag">Incomplete Patch</span>
+            <span class="ptag">Binary Diff</span>
+            <span class="ptag">IDA Pro</span>
+          </div>
+        </div>
+        <div class="post-card-foot">
+          <span class="post-date">2026-11-30</span>
+          <a href="https://0x1sec.github.io/0X1/reverse-engineering/cve-2026-41089-incomplete-patch.html" class="post-read">Read</a>
+        </div>
+      </article>
+
+      <article class="post-card">
         <div class="post-card-stripe stripe-red"></div>
         <div class="post-card-body">
           <div class="post-eyebrow post-eyebrow-red">Malware Analysis · ClickFix</div>
@@ -362,28 +381,6 @@ footer a{color:var(--accent)}
           <a href="https://0x1sec.github.io/0X1/malware-analysis/loader-is-the-malware.html" class="post-read">Read</a>
         </div>
       </article>
-
-
-      <article class="post-card">
-        <div class="post-card-stripe stripe-purple"></div>
-        <div class="post-card-body">
-          <div class="post-eyebrow post-eyebrow-purple">Reverse Engineering · Go Malware</div>
-          <h3 class="post-title">Six Locks, No Key</h3>
-          <p class="post-desc">Reversing a Go dropper's six-step inline payload decryption and statically unpacking a novel infostealer without ever running it.</p>
-          <div class="post-tags">
-            <span class="ptag">Reverse Engineering</span>
-            <span class="ptag">Go</span>
-            <span class="ptag">Static Unpacking</span>
-            <span class="ptag">YARA</span>
-          </div>
-        </div>
-        <div class="post-card-foot">
-          <span class="post-date">2026-11-20</span>
-          <a href="https://0x1sec.github.io/0X1/reverse-engineering/go-dropper.html" class="post-read">Read</a>
-        </div>
-      </article>
-
-
 
 
     </div>
